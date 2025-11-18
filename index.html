@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HotWheels Garage</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Animasi -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+    <!-- My Style -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo"
+        ><img src="img/logo-hotwheels.png" alt="Hotwheels Garage Logo"
+      /></a>
+
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#products">Koleksi</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="navbar-extra">
+        <a href="#" id="shopping-cart-button"
+          ><i data-feather="shopping-cart"></i
+        ></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+
+    <!-- Animasi start -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        easing: "ease-in-out",
+        once: false /* animasi hanya muncul sekali */,
+      });
+    </script>
+    <!-- Animasi end -->
+
+    <!-- Cart -->
+    <div id="cart-box" class="cart-box">
+      <h3>Keranjang</h3>
+      <ul id="cart-items"></ul>
+
+      <p>Total: Rp <span id="cart-total">0</span></p>
+
+      <button id="checkout-btn">Checkout WhatsApp</button>
+    </div>
+
+    <!-- Hero Section start -->
+    <section class="hero" id="home">
+      <div class="mask-container"></div>
+    </section>
+    <!-- Hero Section end -->
+
+    <!-- About Section start -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Kami</h2>
+
+      <div class="row">
+        <div class="about-img">
+          <img src="img/hotwheels-about.png" alt="Tentang Kami" />
+        </div>
+        <div class="content">
+          <h3 class="kenapa">
+            <span class="blue">Kenapa memilih</span>
+            <span class="yellow">Hotwheels</span>
+            <span class="grey">Garage?</span>
+          </h3>
+          <p>
+            HotWheels Garage merupakan proyek latihan dari kami yang sedang
+            belajar dasar pengembangan web. Melalui proyek ini, saya mencoba
+            memahami cara kerja HTML, CSS, dan JavaScript, sekaligus belajar
+            menyesuaikan tampilan dari sebuah template menjadi sesuatu yang
+            sesuai dengan minat saya di dunia otomotif.
+          </p>
+          <p>
+            Dari Basic Line hingga Red Line Club (RLC), kami memiliki semuanya.
+            Setiap kolektor pantas mendapatkan mobil impian mereka.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- About Section end -->
+
+    <!-- Products Section start -->
+    <section class="products" id="products">
+      <h2><span>Koleksi</span> Kami</h2>
+      <p>Ayo pilih dan pesan mobil terbaik kamu!!</p>
+
+      <div class="row">
+        <div class="product-card" data-aos="fade-up">
+          <div class="product-image">
+            <img src="img/products/p1.jpg" alt="PORSCHE 917 LH" />
+          </div>
+          <div class="product-content">
+            <h3>PORSCHE 917 LH</h3>
+            <a href="#" class="buy-button" data-product="PORSCHE 917 LH"
+              >+ Keranjang</a
+            >
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 30K <span>IDR 50K</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up">
+          <div class="product-image">
+            <img src="img/products/p2.jpg" alt="2018 FORD MUSTANG GT" />
+          </div>
+          <div class="product-content">
+            <h3>2018 FORD MUSTANG GT</h3>
+            <a href="#" class="buy-button" data-product="2018 FORD MUSTANG GT"
+              >+ Keranjang</a
+            >
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 30K <span>IDR 55K</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up">
+          <div class="product-image">
+            <img src="img/products/p3.jpg" alt="MUSCLE BOUND" />
+          </div>
+          <div class="product-content">
+            <h3>MUSCLE BOUND</h3>
+            <a href="#" class="buy-button" data-product="MUSCLE BOUND"
+              >+ Keranjang</a
+            >
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 35K <span>IDR 55K</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up">
+          <div class="product-image">
+            <img src="img/products/p4.jpg" alt="2005 FORD MUSTANG" />
+          </div>
+          <div class="product-content">
+            <h3>2005 FORD MUSTANG</h3>
+            <a href="#" class="buy-button" data-product="2005 FORD MUSTANG"
+              >+ Keranjang</a
+            >
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 35K <span>IDR 60K</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up">
+          <div class="product-image">
+            <img src="img/products/p5.jpg" alt="'67 MUSTANG" />
+          </div>
+          <div class="product-content">
+            <h3>'67 MUSTANG</h3>
+            <a href="#" class="buy-button" data-product="'67 MUSTANG"
+              >+ Keranjang</a
+            >
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 30K <span>IDR 50K</span></div>
+          </div>
+        </div>
+        <div class="product-card" data-aos="fade-up">
+          <div class="product-image">
+            <img src="img/products/p6.jpg" alt="MOTO WING" />
+          </div>
+          <div class="product-content">
+            <h3>MOTO WING</h3>
+            <a href="#" class="buy-button" data-product="MOTO WING"
+              >+ Keranjang</a
+            >
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 25K <span>IDR 48K</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Products Section end -->
+
+    <!-- Contact Section start -->
+    <section id="contact" class="contact">
+      <h2><span>Kontak</span> Kami</h2>
+      <p>Hubungi kami jika ada masalah atau ingin memberi saran kepada kami.</p>
+
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253822.07232734544!2d106.94212695370553!3d-6.2676916747442775!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e698671b82e87bf%3A0xe7318771148e5f8a!2sKab.%20Bekasi%2C%20Kec.%20Tambelang%2C%20Kabupaten%20Bekasi%2C%20Jawa%20Barat!5e0!3m2!1sid!2sid!4v1763376160024!5m2!1sid!2sid"
+          width="600"
+          height="450"
+          style="border: 0"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+
+        <form id="contact-form">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" id="nama" placeholder="Nama" />
+          </div>
+
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="text" id="hp" placeholder="No HP" />
+          </div>
+
+          <div class="input-group">
+            <i data-feather="message-circle"></i>
+            <input type="text" id="pesan" placeholder="Pesan / Saran" />
+          </div>
+
+          <button type="submit" id="contact-send" class="btn">
+            Kirim Pesan
+          </button>
+        </form>
+      </div>
+    </section>
+    <!-- Contact Section end -->
+
+    <!-- Footer start -->
+    <footer>
+      <div class="socials">
+        <a href="https://www.instagram.com/yfiahmdr_?igsh=ZHVocTlkaXMxYWw2"
+          ><i data-feather="instagram"></i
+        ></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#products">Koleksi</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="credit">
+        <p>Created by <a href="">Yafi Ahmad R.</a>. | &copy; 2025.</p>
+      </div>
+    </footer>
+    <!-- Footer end -->
+
+    <!-- Modal Box Item Detail start -->
+    <div class="modal" id="item-detail-modal">
+      <div class="modal-container">
+        <a href="#" class="close-icon"><i data-feather="x"></i></a>
+        <div class="modal-content">
+          <img src="img/products/1.jpg" alt="Product 1" />
+          <div class="product-content">
+            <h3>Product 1</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+              Provident, tenetur cupiditate facilis obcaecati ullam maiores
+              minima quos perspiciatis similique itaque, esse rerum eius
+              repellendus voluptatibus!
+            </p>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 30K <span>IDR 55K</span></div>
+            <a href="#"
+              ><i data-feather="shopping-cart"></i> <span>add to cart</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal Box Item Detail end -->
+
+    <!-- Feather Icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- My Javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
